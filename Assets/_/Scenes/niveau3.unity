@@ -40754,42 +40754,18 @@ MonoBehaviour:
   label: {fileID: 1535303182}
   startDelay: 0.76
   words:
-  - pneu
-  - genou
-  - "z\xE8bre"
-  - "oxyg\xE8ne"
-  - zodiaque
-  - klaxon
-  - automne
-  - kayak
-  - strumpf
-  - xylophon
-  - quelle
-  - psychologe
-  - oeil
-  - vadrouiller
-  - purpurin
-  - "\xE9cureuil"
-  - havre
+  - clavier
+  - crayon
+  - miroir
+  - souliers
+  - cadeau
   speaker: {fileID: 872343015}
   wordSounds:
-  - {fileID: 8300000, guid: 1c730c0be2d55d247b05b1848d1d3cad, type: 3}
-  - {fileID: 8300000, guid: c21999d76c316de47a225079ac87cb08, type: 3}
-  - {fileID: 8300000, guid: 0b6b10fc3e8f6944487cd25c303f05b5, type: 3}
-  - {fileID: 8300000, guid: c80f821d2a565884b88db1750393dbe1, type: 3}
-  - {fileID: 8300000, guid: e5ca0a15c6b59af44898940e5da19ff3, type: 3}
-  - {fileID: 8300000, guid: 546f0990f9e5d264e9687b69dbae5e4e, type: 3}
-  - {fileID: 8300000, guid: 7bdb8d3cd78f0764f8f1e34580e61e25, type: 3}
-  - {fileID: 8300000, guid: e2c5cbf69875e1043bf107cdf1b6d7d8, type: 3}
-  - {fileID: 8300000, guid: 0ac2f174c37312048a7cd6a97c417ef1, type: 3}
-  - {fileID: 8300000, guid: 075b9ef740bc201459825f63f7af8ad2, type: 3}
-  - {fileID: 8300000, guid: b534b91ba3af633449652357e03a5ea1, type: 3}
-  - {fileID: 8300000, guid: e92169e5ad06fba49b4bfd50d58659bd, type: 3}
-  - {fileID: 8300000, guid: b819a3557b02f23479518c46c3982a24, type: 3}
-  - {fileID: 8300000, guid: f7fa71a5d8f4ea2449aa269aad21c19c, type: 3}
-  - {fileID: 8300000, guid: 4cb4ace9c3da565449b164b176272cf9, type: 3}
-  - {fileID: 8300000, guid: 01d2cbc53a878f7409d93d41bd589ccc, type: 3}
-  - {fileID: 8300000, guid: 7488fbb1673862f439cfff3a5e3558cb, type: 3}
+  - {fileID: 8300000, guid: 250d5d78783120b44861cc3d9928c258, type: 3}
+  - {fileID: 8300000, guid: fd1dbd51f506bd84d84b3dce64ba8eb9, type: 3}
+  - {fileID: 8300000, guid: 40a836c5a92b1e9498069bf355265cae, type: 3}
+  - {fileID: 8300000, guid: 304dc00bea0846e45933698fc82d5a96, type: 3}
+  - {fileID: 8300000, guid: 71a0a7a15ef96f6488a98498b97e8ae4, type: 3}
   mistakeSound: {fileID: 8300000, guid: 3d0e01cdf82d5cf419567ffcc7f32404, type: 3}
   completeSound: {fileID: 8300000, guid: 433de8519ae01af4b84c1b24ab1cb8fe, type: 3}
   onWrong:
@@ -40924,7 +40900,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  endDelay: 2.41
+  endDelay: 1.86
 --- !u!4 &872343014
 Transform:
   m_ObjectHideFlags: 0
@@ -47124,7 +47100,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 07e0da95169b59446b048bc6ef6d2ffc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -7.41
+      value: -6.81
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 07e0da95169b59446b048bc6ef6d2ffc, type: 3}
       propertyPath: m_LocalPosition.y
@@ -93379,9 +93355,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 5854742c5aef16f4f961dfe241173eb8, type: 3}
+  m_Resource: {fileID: 8300000, guid: ed99ae3f1d210684cb20429844a5f0be, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.335
+  m_Volume: 0.15
   m_Pitch: 1
   Loop: 1
   Mute: 0

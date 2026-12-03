@@ -30903,36 +30903,24 @@ MonoBehaviour:
   label: {fileID: 1535303182}
   startDelay: 1
   words:
-  - milliard
-  - trois
-  - estomac
-  - moustique
-  - champignon
-  - transcription
-  - grenouille
-  - kayak
-  - gymnase
-  - bijou
-  - exquis
-  - squelette
-  - mythe
-  - larynx
+  - fourchette
+  - dentiste
+  - guitare
+  - parapluie
+  - ciseaux
+  - "v\xE9lo"
+  - dragon
+  - "montgolfi\xE8re"
   speaker: {fileID: 872343015}
   wordSounds:
-  - {fileID: 8300000, guid: 59799fe01a5b63c4baf6d106bef62a03, type: 3}
-  - {fileID: 8300000, guid: ab448a9603421f2418d6d2f6bb3754f9, type: 3}
-  - {fileID: 8300000, guid: 01acaf5c0164b6b4d91c183e7b2f1005, type: 3}
-  - {fileID: 8300000, guid: 316a91e0e795bc044aeaf388128d82e9, type: 3}
-  - {fileID: 8300000, guid: d0c034c1d57af0441a4c206cd6b3a48d, type: 3}
-  - {fileID: 8300000, guid: a17ddc75e4ac3964095e3da19bc04627, type: 3}
-  - {fileID: 8300000, guid: 1e47d4bbcdb067541ae5219b2fada67c, type: 3}
-  - {fileID: 8300000, guid: e2c5cbf69875e1043bf107cdf1b6d7d8, type: 3}
-  - {fileID: 8300000, guid: 01d9b8ac26765a448a83c4820be419f6, type: 3}
-  - {fileID: 8300000, guid: a66840e1d3cd7a74bafa7c180d28caf8, type: 3}
-  - {fileID: 8300000, guid: 5bbc6408783060448a49e42b5dd9bec5, type: 3}
-  - {fileID: 8300000, guid: d8b922b2c5d254b418f09c6c02896e7b, type: 3}
-  - {fileID: 8300000, guid: 22128bc858ea143419701ad7995e2533, type: 3}
-  - {fileID: 8300000, guid: 978f80a765cbe8246bb95b0d05314f2f, type: 3}
+  - {fileID: 8300000, guid: f1cfbd64e879d5745b65fc719b0cc783, type: 3}
+  - {fileID: 8300000, guid: e407a42af9d34ff41aa8b6663f28009b, type: 3}
+  - {fileID: 8300000, guid: f2f5628d897431045bc34ff9ba10ca35, type: 3}
+  - {fileID: 8300000, guid: 5b7a764766bebca4da762c2ae6ba1038, type: 3}
+  - {fileID: 8300000, guid: c651612972522764f808e67858f39b73, type: 3}
+  - {fileID: 8300000, guid: 29ef50930fbae1347baba3d86f84a6ef, type: 3}
+  - {fileID: 8300000, guid: 2b8e98b7429510346a8acfcc144de94c, type: 3}
+  - {fileID: 8300000, guid: 35b64dc7f75c85b418c665bf743bc8d8, type: 3}
   mistakeSound: {fileID: 8300000, guid: 3d0e01cdf82d5cf419567ffcc7f32404, type: 3}
   completeSound: {fileID: 8300000, guid: 433de8519ae01af4b84c1b24ab1cb8fe, type: 3}
   onWrong:
@@ -31009,7 +30997,7 @@ MonoBehaviour:
   boomDelay: 0
   nextScene: niveau3
   autoStart: 1
-  audioOnly: 0101010101010001010101010101
+  audioOnly: 010101010101010101
   livesText: {fileID: 1159327548}
   defeatScene: defaite
   startLives: 3

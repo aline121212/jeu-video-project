@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 
+
 public class TypingWord : MonoBehaviour
 {
     public TMP_Text label;
@@ -31,6 +32,9 @@ public class TypingWord : MonoBehaviour
     float streakTarget;
     public ParticleSystem boom;
     public float boomDelay = 0.3f;
+    public UnityEvent onLevelComplete;
+    public float endDelay = 3f;
+    bool ended;
 
 
     int index;
@@ -174,9 +178,15 @@ public class TypingWord : MonoBehaviour
     {
         if (index >= words.Length)
         {
-            if (!string.IsNullOrEmpty(nextScene)) SceneManager.LoadScene(nextScene);
+            if (!ended)
+            {
+                ended = true;
+                onLevelComplete.Invoke();
+                Invoke(nameof(LoadNext), endDelay);
+            }
             return;
         }
+
         CancelInvoke(nameof(PlayBoom));
         if (boom != null) boom.Stop(true, ParticleSystemStopBehavior.StopEmitting);
 
@@ -188,7 +198,13 @@ public class TypingWord : MonoBehaviour
 
         if (speaker != null && i < wordSounds.Length && wordSounds[i] != null)
             speaker.PlayOneShot(wordSounds[i]);
+       
     }
+
+ void LoadNext()
+        {
+            if (!string.IsNullOrEmpty(nextScene)) SceneManager.LoadScene(nextScene);
+        }
 
     void Refresh()
     {
