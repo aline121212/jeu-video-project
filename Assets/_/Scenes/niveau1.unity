@@ -19065,7 +19065,7 @@ MonoBehaviour:
   mistakeSound: {fileID: 8300000, guid: 3d0e01cdf82d5cf419567ffcc7f32404, type: 3}
   completeSound: {fileID: 8300000, guid: 433de8519ae01af4b84c1b24ab1cb8fe, type: 3}
   nextScene: niveau2
-  autoStart: 1
+  autoStart: 0
   onWrong:
     m_PersistentCalls:
       m_Calls:
@@ -21898,7 +21898,19 @@ MonoBehaviour:
       m_Calls: []
   onFinished:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1623481673}
+        m_TargetAssemblyTypeName: SceneGo, Assembly-CSharp
+        m_MethodName: Go
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: defaite
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1028506919
 GameObject:
   m_ObjectHideFlags: 0
@@ -28537,6 +28549,7 @@ RectTransform:
   m_LocalScale: {x: 0.8204452, y: 0.8204452, z: 0.8204452}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1623481674}
   - {fileID: 1010009909}
   m_Father: {fileID: 200613739}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -35492,6 +35505,50 @@ Transform:
   m_Children:
   - {fileID: 613646718}
   m_Father: {fileID: 731441039}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1623481672
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1623481674}
+  - component: {fileID: 1623481673}
+  m_Layer: 0
+  m_Name: ChargeurScene
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1623481673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623481672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f3699fda4755f049b4196ff8c0dd0c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneGo
+--- !u!4 &1623481674
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623481672}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1643.9014, y: -1652.9833, z: 12.188565}
+  m_LocalScale: {x: 1.2188505, y: 1.2188505, z: 1.2188505}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1344643122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1646415352
 GameObject:

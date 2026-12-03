@@ -30911,6 +30911,9 @@ MonoBehaviour:
   - "v\xE9lo"
   - dragon
   - "montgolfi\xE8re"
+  - champignon
+  - bijou
+  - genouille
   speaker: {fileID: 872343015}
   wordSounds:
   - {fileID: 8300000, guid: f1cfbd64e879d5745b65fc719b0cc783, type: 3}
@@ -30921,6 +30924,9 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 29ef50930fbae1347baba3d86f84a6ef, type: 3}
   - {fileID: 8300000, guid: 2b8e98b7429510346a8acfcc144de94c, type: 3}
   - {fileID: 8300000, guid: 35b64dc7f75c85b418c665bf743bc8d8, type: 3}
+  - {fileID: 8300000, guid: d0c034c1d57af0441a4c206cd6b3a48d, type: 3}
+  - {fileID: 8300000, guid: a66840e1d3cd7a74bafa7c180d28caf8, type: 3}
+  - {fileID: 8300000, guid: 08950500bdc740d419417d61fd4312d6, type: 3}
   mistakeSound: {fileID: 8300000, guid: 3d0e01cdf82d5cf419567ffcc7f32404, type: 3}
   completeSound: {fileID: 8300000, guid: 433de8519ae01af4b84c1b24ab1cb8fe, type: 3}
   onWrong:
@@ -75961,7 +75967,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a71dfa348488a64aa69e47a3b7554ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CountdownTimer
-  duration: 120
+  duration: 90
   startOnLoad: 1
   warningThreshold: 10
   text: {fileID: 1722283682}
@@ -75974,7 +75980,19 @@ MonoBehaviour:
       m_Calls: []
   onFinished:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2137665031}
+        m_TargetAssemblyTypeName: SceneGo, Assembly-CSharp
+        m_MethodName: Go
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: defaite
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1630117996
 GameObject:
   m_ObjectHideFlags: 0
@@ -78760,6 +78778,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1628573730}
+  - {fileID: 2137665030}
   m_Father: {fileID: 200613739}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
@@ -92190,6 +92209,50 @@ Transform:
   m_Children: []
   m_Father: {fileID: 213066556}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2137665029
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2137665030}
+  - component: {fileID: 2137665031}
+  m_Layer: 0
+  m_Name: ChargeurScene
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2137665030
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2137665029}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1779.6472, y: -1862.6451, z: 13.662013}
+  m_LocalScale: {x: 1.3661945, y: 1.3661945, z: 1.3661945}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1722283681}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2137665031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2137665029}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f3699fda4755f049b4196ff8c0dd0c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneGo
 --- !u!1 &2138459029
 GameObject:
   m_ObjectHideFlags: 0
