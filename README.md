@@ -6,7 +6,7 @@
 - Réécouter le mot en cours : 	Clic sur le bouton Répéter
 - *Les accents (é, è, ê, â, ô) doivent être écit avec ton clavier.*
 
-## Lien itch.io
+## Lien itch.io :  [Épelle ou tomate-itchio](https://alinet24.itch.io/epelle-ou-tomate)
 
 ## Crédits
 - Musique : Pixabay ( alex-morgan )
