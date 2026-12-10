@@ -1,29 +1,21 @@
+
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 using TMPro;
 
-/// <summary>
-/// Countdown: the remaining time, its rules, its display and its events.
-/// The CES calls StartTimer(), StopTimer() or AddTime(float) with an Invoke Events action.
-/// Time freezes on its own when the pause menu sets Time.timeScale to 0.
-/// </summary>
 public class CountdownTimer : MonoBehaviour
 {
     [Header("Value")]
-    [Tooltip("Duration in seconds")]
     public float duration = 60f;
-
-    [Tooltip("Checked: starts when the scene loads. Unchecked: waits for a call to StartTimer().")]
     public bool startOnLoad = true;
-
-    [Tooltip("Below this number of seconds, On Warning fires once (e.g. red text, faster music). 0 = no warning.")]
     public float warningThreshold = 10f;
 
-    [Header("Display")]
-    [Tooltip("Canvas text")]
-    public TMP_Text text;
+    [Header("Scene Transition")]
+    public string finishScene = "defaite";
 
-    [Tooltip("{0} = minutes, {1} = seconds, {2} = hundredths (optional). E.g. {0:00}:{1:00}.{2:00}")]
+    [Header("Display")]
+    public TMP_Text text;
     public string format = "{0:00}:{1:00}";
 
     [Header("Events")]
@@ -42,7 +34,9 @@ public class CountdownTimer : MonoBehaviour
     {
         remaining = duration;
         Display();
-        if (startOnLoad) StartTimer();
+
+        if (startOnLoad)
+            StartTimer();
     }
 
     void Update()
@@ -51,7 +45,8 @@ public class CountdownTimer : MonoBehaviour
 
         remaining -= Time.deltaTime;
 
-        if (!warningGiven && warningThreshold > 0 && remaining <= warningThreshold)
+        if (!warningGiven && warningThreshold > 0 &&
+            remaining <= warningThreshold)
         {
             warningGiven = true;
             onWarning.Invoke();
@@ -62,42 +57,59 @@ public class CountdownTimer : MonoBehaviour
             remaining = 0;
             running = false;
             Display();
+
             onFinished.Invoke();
+
+            LoadFinishScene();
             return;
         }
 
         Display();
     }
 
-    // --- Public methods: visible in Invoke Events and On Click ---
-
-    /// <summary>Starts over from the full duration.</summary>
     public void StartTimer()
     {
         remaining = duration;
         warningGiven = false;
         running = true;
+
         Display();
         onStarted.Invoke();
     }
 
-    public void StopTimer() => running = false;
-
-    /// <summary>Resumes where it stopped.</summary>
-    public void ResumeTimer()
+    public void StopTimer()
     {
-        if (remaining > 0) running = true;
+        running = false;
     }
 
-    /// <summary>Time bonus (positive) or penalty (negative).</summary>
+    public void ResumeTimer()
+    {
+        if (remaining > 0)
+            running = true;
+    }
+
     public void AddTime(float seconds)
     {
         remaining = Mathf.Max(0, remaining + seconds);
-        if (remaining > warningThreshold) warningGiven = false;
+
+        if (remaining > warningThreshold)
+            warningGiven = false;
+
         Display();
     }
 
-    // --- Display ---
+    void LoadFinishScene()
+    {
+        if (string.IsNullOrEmpty(finishScene))
+        {
+            Debug.LogError("Finish scene name is empty!");
+            return;
+        }
+
+        Debug.Log("Timer finished! Loading scene: " + finishScene);
+
+        SceneManager.LoadSceneAsync(finishScene, LoadSceneMode.Single);
+    }
 
     void Display()
     {
@@ -105,16 +117,25 @@ public class CountdownTimer : MonoBehaviour
 
         if (format.Contains("{2"))
         {
-            // With hundredths: round down, so the display reaches 00:00.00 exactly at the end
             int hundredths = Mathf.FloorToInt(remaining * 100f);
             int totalSeconds = hundredths / 100;
-            text.text = string.Format(format, totalSeconds / 60, totalSeconds % 60, hundredths % 100);
+
+            text.text = string.Format(
+                format,
+                totalSeconds / 60,
+                totalSeconds % 60,
+                hundredths % 100
+            );
         }
         else
         {
-            // Without hundredths: round up, so 00:00 only shows when time is up
             int totalSeconds = Mathf.CeilToInt(remaining);
-            text.text = string.Format(format, totalSeconds / 60, totalSeconds % 60);
+
+            text.text = string.Format(
+                format,
+                totalSeconds / 60,
+                totalSeconds % 60
+            );
         }
     }
 }

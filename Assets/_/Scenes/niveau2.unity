@@ -30913,7 +30913,9 @@ MonoBehaviour:
   - "montgolfi\xE8re"
   - champignon
   - bijou
-  - genouille
+  - grenouille
+  - papillon
+  - requin
   speaker: {fileID: 872343015}
   wordSounds:
   - {fileID: 8300000, guid: f1cfbd64e879d5745b65fc719b0cc783, type: 3}
@@ -30927,6 +30929,8 @@ MonoBehaviour:
   - {fileID: 8300000, guid: d0c034c1d57af0441a4c206cd6b3a48d, type: 3}
   - {fileID: 8300000, guid: a66840e1d3cd7a74bafa7c180d28caf8, type: 3}
   - {fileID: 8300000, guid: 08950500bdc740d419417d61fd4312d6, type: 3}
+  - {fileID: 8300000, guid: bc4dc54ea1c8c944ca56c27593ae1fe4, type: 3}
+  - {fileID: 8300000, guid: a53c326fdf8571e46a57057ddd227d15, type: 3}
   mistakeSound: {fileID: 8300000, guid: 3d0e01cdf82d5cf419567ffcc7f32404, type: 3}
   completeSound: {fileID: 8300000, guid: 433de8519ae01af4b84c1b24ab1cb8fe, type: 3}
   onWrong:
@@ -31015,7 +31019,7 @@ MonoBehaviour:
   boomDelay: 0
   nextScene: niveau3
   autoStart: 1
-  audioOnly: 010101010101010101010101
+  audioOnly: 01010101010101010101010101
   livesText: {fileID: 1159327548}
   defeatScene: defaite
   startLives: 3
@@ -75979,7 +75983,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a71dfa348488a64aa69e47a3b7554ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CountdownTimer
-  duration: 90
+  duration: 60
   startOnLoad: 1
   warningThreshold: 10
   text: {fileID: 1722283682}

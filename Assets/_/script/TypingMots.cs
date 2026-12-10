@@ -146,7 +146,7 @@ public class TypingWord : MonoBehaviour
 
         if (wordsRight >= 2)
         {
-            tomatoText.text = "x" + wordsRight + " streak";
+            tomatoText.text = "x" + wordsRight + " combo";
             tomatoText.alpha = 0f;
             streakTarget = 1f;
             if (tomatoAnimator != null) tomatoAnimator.SetTrigger("pop");
